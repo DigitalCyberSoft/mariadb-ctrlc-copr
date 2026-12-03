@@ -19,7 +19,7 @@ jobs:
       - name: Install tooling
         run: dnf -y install git copr-cli rpm-build rpmdevtools
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Configure copr-cli
         env:
